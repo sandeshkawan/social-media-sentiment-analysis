@@ -1,0 +1,42 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+secrets.toml
+.streamlit/secrets.toml
+kaggle.json
+credentials*.json
+
+# Python build / cache files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Spark / Hadoop artefacts
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+
+# Generated data: reproduce with `python run_pipeline.py --dataset all`
+data/raw/airline/*.csv
+data/raw/synthetic/*.csv
+data/processed/**
+!data/processed/.gitkeep
+!data/raw/airline/.gitkeep
+!data/raw/synthetic/.gitkeep
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

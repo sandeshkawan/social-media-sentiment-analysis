@@ -1,0 +1,10 @@
+# Python 3.10 - 3.13. Install into a project-local virtual environment (see README).
+pyspark==3.5.5          # needs a Java runtime (8, 11 or 17); pipeline falls back to SQLite without it
+pandas>=2.0,<3         # PySpark 3.5 is tested with pandas 2.x
+setuptools             # provides 'distutils', which PySpark 3.5 imports and Python 3.12+ no longer ships
+pyarrow>=14
+vaderSentiment==3.3.2   # MIT licence
+streamlit>=1.35
+plotly>=5.20
+matplotlib>=3.8
+requests>=2.31
